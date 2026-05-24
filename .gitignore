@@ -1,0 +1,264 @@
+# =============================================================================
+# .gitignore untuk Projek Dashboard Streamlit Python
+# Projek: Krisis Kemampuan Milik Rumah Malaysia
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# -----------------------------------------------------------------------------
+# Virtual Environments
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.env/
+virtualenv/
+
+# -----------------------------------------------------------------------------
+# Environment Variables & Secrets (PENTING - jangan upload ke GitHub!)
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.env
+secrets.toml
+.streamlit/secrets.toml
+config.ini
+credentials.json
+api_keys.txt
+
+# -----------------------------------------------------------------------------
+# Streamlit
+# -----------------------------------------------------------------------------
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# -----------------------------------------------------------------------------
+# IDEs & Editors
+# -----------------------------------------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+# -----------------------------------------------------------------------------
+# Jupyter Notebook
+# -----------------------------------------------------------------------------
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# -----------------------------------------------------------------------------
+# Sistem Operasi
+# -----------------------------------------------------------------------------
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# -----------------------------------------------------------------------------
+# Logs & Databases
+# -----------------------------------------------------------------------------
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# -----------------------------------------------------------------------------
+# Data Files (sesuaikan mengikut keperluan)
+# -----------------------------------------------------------------------------
+# Uncomment jika tidak mahu upload data mentah ke GitHub
+# data/raw/
+# data/processed/
+# *.csv
+# *.xlsx
+# *.parquet
+
+# Tetapi BENARKAN data sampel/demo:
+# !data/sample/
+
+# -----------------------------------------------------------------------------
+# Output Files
+# -----------------------------------------------------------------------------
+# Output files yang dijana secara automatik
+output/
+outputs/
+exports/
+*.pdf
+# (Uncomment jika tidak mahu PDF dimasukkan)
+
+# Tetapi BENARKAN dokumen utama:
+artikel-akademik.docx
+!panduan-pelaksanaan.md
+!README.md
+
+# -----------------------------------------------------------------------------
+# Testing & Coverage
+# -----------------------------------------------------------------------------
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+htmlcov/
+
+# -----------------------------------------------------------------------------
+# Type Checking
+# -----------------------------------------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# -----------------------------------------------------------------------------
+# Documentation
+# -----------------------------------------------------------------------------
+docs/_build/
+docs/.doctrees/
+site/
+
+# -----------------------------------------------------------------------------
+# Temporary Files
+# -----------------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+tmp/
+temp/
+
+# -----------------------------------------------------------------------------
+# Archives (biasanya tidak perlu di repo)
+# -----------------------------------------------------------------------------
+files.zip
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# Tetapi benarkan archive penting jika perlu:
+# !important-archive.zip
+
+# -----------------------------------------------------------------------------
+# Streamlit Cloud / Deployment
+# -----------------------------------------------------------------------------
+.streamlit/
+!.streamlit/config.toml
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+.DS_Store
+*.swp
+.Trash-*
+*.pid
+*.seed
+*.pid.lock
+.grunt
+node_modules/
+bower_components/
+
+# Local development files
+local_*.py
+test_*.py
+debug_*.py
+scratch.py
+playground.py
+
+# -----------------------------------------------------------------------------
+# Sensitive / Personal Data (PENTING!)
+# -----------------------------------------------------------------------------
+personal_data/
+private/
+confidential/
+*.private
+TODO_private.md
+notes_personal.md
