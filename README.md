@@ -1,4 +1,10 @@
-# 🏠 Dashboard Krisis Kemampuan Milik Rumah Malaysia
+# 🏠 Housing Malaysia Dashboard
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://housing-malaysia.streamlit.app)
+
+Dashboard analisis krisis kemampuan milik rumah Malaysia (1995-2055).
+
+🔗 **Live Demo:** [housing-malaysia.streamlit.app](https://housing-malaysia.streamlit.app)
 
 Dashboard interaktif yang menganalisis krisis kemampuan milik rumah di Malaysia (1995-2055) berdasarkan data rasmi DOSM, NAPIC, dan Bank Negara Malaysia.
 
